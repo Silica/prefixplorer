@@ -20,7 +20,7 @@
 - [SDL3_ttf](https://github.com/libsdl-org/SDL_ttf): [zlib License](https://github.com/libsdl-org/SDL_ttf/blob/main/LICENSE.txt)
 - SDL3_ttf が利用するフォント関連ライブラリ:
   - [FreeType](https://gitlab.freedesktop.org/freetype/freetype): [FreeType License (FTL)](https://gitlab.freedesktop.org/freetype/freetype/-/blob/master/docs/FTL.TXT)
-  - [HarfBuzz](https://github.com/harfbuzz/harfbuzz): [MIT License](https://github.com/harfbuzz/harfbuzz/blob/main/COPYING)
+  - [HarfBuzz](https://github.com/harfbuzz/harfbuzz): [MIT License](https://github.com/harfbuzz/harfbuzz/blob/main/COPYING) [UNICODE LICENSE V3](https://github.com/harfbuzz/harfbuzz/blob/main/COPYING.unicode)
   - [PlutoSVG](https://github.com/sammycage/plutosvg): [MIT License](https://github.com/sammycage/plutosvg/blob/master/LICENSE)
   - [PlutoVG](https://github.com/sammycage/plutovg): [MIT License](https://github.com/sammycage/plutovg/blob/main/LICENSE)
 - [SDL3-wrapper](https://github.com/Silica/SDL3-wrapper) (externalに同梱): [zlib License](https://github.com/Silica/SDL3-wrapper/blob/main/LICENSE)
