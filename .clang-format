@@ -1,0 +1,7 @@
+BasedOnStyle: Microsoft
+UseTab: ForContinuationAndIndentation
+AllowShortBlocksOnASingleLine: Always
+AllowShortCaseLabelsOnASingleLine: true
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: true

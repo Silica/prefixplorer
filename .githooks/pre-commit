@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# システムの clang-format を優先し、なければ VS Code 拡張機能内を探す
+CLANG_FORMAT=$(command -v clang-format || ls -1 ~/.vscode-server/extensions/ms-vscode.cpptools-*-linux-*/LLVM/bin/clang-format 2>/dev/null | sort -V | tail -n 1 || true)
+
+if [ -z "$CLANG_FORMAT" ] || [ ! -x "$CLANG_FORMAT" ]; then
+  echo "clang-format not found" >&2
+  exit 1
+fi
+
+# ステージングされた src/ と include/ 配下のファイルを取得
+mapfile -d '' FILES < <(git diff --cached --name-only -z --diff-filter=ACMR -- src include)
+
+if [ ${#FILES[@]} -gt 0 ]; then
+  # フォーマット実行
+  "$CLANG_FORMAT" -i -style=file "${FILES[@]}"
+  # 整形後のファイルを再度ステージングしてそのままコミットへ進む
+  git add -- "${FILES[@]}"
+fi

@@ -1,0 +1,6 @@
+*.ttf
+a.out
+/build*/
+/deps/
+/.cache/
+session.txt

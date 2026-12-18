@@ -1,0 +1,36 @@
+{
+	"name": "C++ SDL3",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"editorconfig.editorconfig",
+				"llvm-vs-code-extensions.vscode-clangd",
+				"ms-vscode.cpptools",
+				"ms-vscode.cmake-tools"
+			],
+			"settings": {
+				"C_Cpp.intelliSenseEngine": "disabled",
+				"clangd.arguments": [
+					"--background-index",
+					"--clang-tidy",
+					"--header-insertion=iwyu"
+				],
+				"clangd.fallbackFlags": [
+					"-std=c++20"
+				],
+				"[cpp]": {
+					"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+					"editor.formatOnSave": true
+				},
+				"[c]": {
+					"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
+					"editor.formatOnSave": true
+				}
+			}
+		}
+	},
+	"postCreateCommand": "git config --local core.hooksPath .githooks && chmod +x .githooks/*"
+}
