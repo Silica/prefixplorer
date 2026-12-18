@@ -1,0 +1,68 @@
+# Prefix Explorer の設定ファイル
+# 変更後はコマンドプロンプトで `settings load` を実行すると反映されます。
+# 実行ファイルと同じディレクトリ、またはカレントディレクトリから読み込みます。
+# 起動引数でパスを指定することもできます (例: Prefix Explorer my_settings.txt)。
+# '#' 以降はコメント。未知の項目は無視され、不正な値は安全な範囲に丸められます。
+
+[font]
+font_file=
+font_size=15
+
+[window]
+window_width=1100
+window_height=700
+bottom_panel_y=460
+min_panel_height=40
+
+[text_layout]
+line_gap=2
+min_line_height=16
+fallback_line_height=18
+padding=6
+tab_bar_padding=6
+tab_bar_min_height=20
+status_padding=6
+status_min_height=20
+status_fallback_height=24
+menu_item_padding=6
+menu_min_item_height=18
+menu_fallback_item_height=20
+
+[filer]
+# 詳細表示の列幅・余白。フォントサイズを変えたときはここで調整する。
+filer_header_extra=4
+filer_name_inset=6
+filer_right_inset=8
+filer_size_column_width=60
+filer_date_column_width=130
+filer_type_column_width=72
+filer_details_min_width=300
+filer_header_text_inset_y=2
+filer_row_text_inset_y=1
+
+[limits]
+text_cache_entries=512
+text_cache_bytes=33554432
+undo_limit=100
+undo_byte_limit=4194304
+tab_width=4
+output_line_limit=1000
+# エディタが読み込むファイルサイズの上限 (バイト)。超えるファイルは開かない。
+editor_max_file_bytes=33554432
+
+[encoding]
+# エディタとコマンドプロンプトの標準入出力で使う既定の文字コード。
+# utf8 / utf-8 のほか、932 や cp932 のようなコードページ番号 (cp<番号>) を指定できます。
+# Windows の既定は cp932、それ以外は utf8。
+text_encoding=
+
+[session]
+# session_file が空なら実行ファイルの隣の session.txt を使います。
+# 絶対パスならそのまま、相対パスならこの settings.txt のあるディレクトリを基準にします。
+session_file=
+session_autosave=true
+session_autosave_interval_ms=30000
+
+[gamepad]
+# 左スティックでマウスを動かす速度の倍率 (0 で無効、最大 10)。
+gamepad_mouse_sensitivity=1
